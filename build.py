@@ -27,7 +27,7 @@ for i, r in enumerate(C, 1):
 
 ld = {"@context": "https://schema.org", "@graph": [
     {"@type": "Dataset", "name": "Top 50 Security YouTube Channels", "url": SITE, "dateModified": D["checked"],
-     "description": "50 popular cybersecurity YouTube channels ranked by subscribers, with video counts, focus, latest upload and who runs each one.",
+     "description": "50 cybersecurity YouTube channels, each led by a person and focused on teaching, ranked by subscribers, with video counts, focus, latest upload and who runs each one.",
      "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
      "creator": {"@type": "Person", "name": "Anshu Gupta", "url": "https://www.linkedin.com/in/fromanshu/"},
      "sameAs": "https://github.com/anshug/top-50-security-youtube-channels"},

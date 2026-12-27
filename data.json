@@ -92,19 +92,18 @@
    "subscribers_jan_2025": "1.15M"
   },
   {
-   "channel": "The Cyber Mentors",
-   "url": "https://www.youtube.com/@TCMSecurityAcademy",
+   "channel": "Low Level",
+   "url": "https://www.youtube.com/@LowLevelTV",
    "run_by": [
     [
-     "TCM Security",
-     "https://www.linkedin.com/company/tcm-security-inc"
+     "Low Level",
+     "https://lowlevel.tv"
     ]
    ],
-   "subscribers": "1.03M",
-   "videos": "638",
-   "focus": "Ethical hacking and security training",
-   "latest_upload": "2026-12",
-   "subscribers_jan_2025": "854K"
+   "subscribers": "1.22M",
+   "videos": "424",
+   "focus": "New vulnerabilities and low-level programming",
+   "latest_upload": "2026-12"
   },
   {
    "channel": "HackerSploit",
@@ -122,36 +121,6 @@
    "subscribers_jan_2025": "950K"
   },
   {
-   "channel": "Hak5",
-   "url": "https://www.youtube.com/@hak5",
-   "run_by": [
-    [
-     "Hak5",
-     "https://www.linkedin.com/company/hak5-llc/"
-    ]
-   ],
-   "subscribers": "1M",
-   "videos": "2.1K",
-   "focus": "Security news and pentest gear",
-   "latest_upload": "2026-12",
-   "subscribers_jan_2025": "948K"
-  },
-  {
-   "channel": "Null Byte",
-   "url": "https://www.youtube.com/@NullByteWHT",
-   "run_by": [
-    [
-     "WonderHowTo",
-     "https://null-byte.wonderhowto.com/"
-    ]
-   ],
-   "subscribers": "953K",
-   "videos": "234",
-   "focus": "Ethical hacking tutorials",
-   "latest_upload": "2025-05",
-   "subscribers_jan_2025": "946K"
-  },
-  {
    "channel": "LiveOverflow",
    "url": "https://www.youtube.com/@LiveOverflow",
    "run_by": [
@@ -167,49 +136,32 @@
    "subscribers_jan_2025": "898K"
   },
   {
-   "channel": "Unsupervised Learning",
-   "url": "https://www.youtube.com/@unsupervised-learning",
+   "channel": "Tech Raj",
+   "url": "https://www.youtube.com/@TechRaj156",
    "run_by": [
     [
-     "Daniel Miessler",
-     "https://www.linkedin.com/in/danielmiessler/"
+     "Teja",
+     "https://techraj.io"
     ]
    ],
-   "subscribers": "699K",
-   "videos": "300",
-   "focus": "AI, security and interviews",
-   "latest_upload": "2026-12",
-   "subscribers_jan_2025": "642K"
+   "subscribers": "766K",
+   "videos": "377",
+   "focus": "Ethical hacking and AI security demos",
+   "latest_upload": "2026-12"
   },
   {
-   "channel": "zSecurity",
-   "url": "https://www.youtube.com/@zSecurity",
+   "channel": "LaurieWired",
+   "url": "https://www.youtube.com/@lauriewired",
    "run_by": [
     [
-     "zSecurity",
-     "https://www.linkedin.com/company/zsecurity-com/"
+     "LaurieWired",
+     "https://github.com/LaurieWired"
     ]
    ],
-   "subscribers": "667K",
-   "videos": "371",
-   "focus": "Ethical hacking training",
-   "latest_upload": "2026-12",
-   "subscribers_jan_2025": "538K"
-  },
-  {
-   "channel": "PC Security Channel",
-   "url": "https://www.youtube.com/@pcsecuritychannel",
-   "run_by": [
-    [
-     "PC Security Channel",
-     "https://www.linkedin.com/company/tpsctech/"
-    ]
-   ],
-   "subscribers": "648K",
-   "videos": "763",
-   "focus": "Antivirus testing and malware analysis",
-   "latest_upload": "2026-12",
-   "subscribers_jan_2025": "549K"
+   "subscribers": "555K",
+   "videos": "119",
+   "focus": "Reverse engineering and how computers work",
+   "latest_upload": "2026-11"
   },
   {
    "channel": "Hussein Nasser",
@@ -242,12 +194,40 @@
    "subscribers_jan_2025": "459K"
   },
   {
+   "channel": "Naomi Brockwell TV",
+   "url": "https://www.youtube.com/@NaomiBrockwellTV",
+   "run_by": [
+    [
+     "Naomi Brockwell",
+     "https://nbtv.media"
+    ]
+   ],
+   "subscribers": "456K",
+   "videos": "710",
+   "focus": "Digital privacy for everyday users",
+   "latest_upload": "2026-12"
+  },
+  {
+   "channel": "Joe Grand",
+   "url": "https://www.youtube.com/@JoeGrand",
+   "run_by": [
+    [
+     "Joe Grand",
+     "https://joegrand.com"
+    ]
+   ],
+   "subscribers": "453K",
+   "videos": "251",
+   "focus": "Hardware hacking",
+   "latest_upload": "2026-03"
+  },
+  {
    "channel": "TechChip",
    "url": "https://www.youtube.com/@techchipnet",
    "run_by": [
     [
-     "TechChip",
-     ""
+     "Anil Parashar",
+     "https://www.techchip.net/"
     ]
    ],
    "subscribers": "452K",
@@ -267,9 +247,23 @@
    ],
    "subscribers": "428K",
    "videos": "1.1K",
-   "focus": "Ethical hacking and application security",
+   "focus": "Ethical hacking and application security, partly in Hindi",
    "latest_upload": "2026-12",
    "subscribers_jan_2025": "361K"
+  },
+  {
+   "channel": "UnixGuy",
+   "url": "https://www.youtube.com/@UnixGuy",
+   "run_by": [
+    [
+     "Abed Hamdan",
+     "https://www.linkedin.com/in/abedhamdan"
+    ]
+   ],
+   "subscribers": "337K",
+   "videos": "274",
+   "focus": "Careers and governance, risk and compliance (GRC)",
+   "latest_upload": "2026-12"
   },
   {
    "channel": "IppSec",
@@ -302,21 +296,6 @@
    "subscribers_jan_2025": "240K"
   },
   {
-   "channel": "IT Career Questions",
-   "url": "https://www.youtube.com/@ITCareerQuestions",
-   "run_by": [
-    [
-     "Zach Hill",
-     "https://www.linkedin.com/in/iamnerdy/"
-    ]
-   ],
-   "subscribers": "295K",
-   "videos": "1.2K",
-   "focus": "IT career advice",
-   "latest_upload": "2026-12",
-   "subscribers_jan_2025": "285K"
-  },
-  {
    "channel": "Simply Cyber",
    "url": "https://www.youtube.com/@SimplyCyber",
    "run_by": [
@@ -332,34 +311,18 @@
    "subscribers_jan_2025": "216K"
   },
   {
-   "channel": "Cyberspatial",
-   "url": "https://www.youtube.com/@Cyberspatial",
+   "channel": "El Pingüino de Mario",
+   "url": "https://www.youtube.com/@ElPinguinoDeMario",
    "run_by": [
     [
-     "Cyberspatial",
-     "https://www.linkedin.com/company/cyberspatial/"
+     "Mario",
+     "https://www.linkedin.com/in/maalfer1"
     ]
    ],
-   "subscribers": "280K",
-   "videos": "43",
-   "focus": "Network analysis and security training",
-   "latest_upload": "2024-08",
-   "subscribers_jan_2025": "280K"
-  },
-  {
-   "channel": "PwnFunction",
-   "url": "https://www.youtube.com/@PwnFunction",
-   "run_by": [
-    [
-     "Suraj M",
-     "https://www.linkedin.com/in/pwnfunction/"
-    ]
-   ],
-   "subscribers": "238K",
-   "videos": "22",
-   "focus": "Animated vulnerability explainers",
-   "latest_upload": "2025-06",
-   "subscribers_jan_2025": "206K"
+   "subscribers": "273K",
+   "videos": "752",
+   "focus": "Ethical hacking, in Spanish",
+   "latest_upload": "2026-12"
   },
   {
    "channel": "Grant Collins",
@@ -377,6 +340,34 @@
    "subscribers_jan_2025": "222K"
   },
   {
+   "channel": "Josh Madakor",
+   "url": "https://www.youtube.com/@JoshMadakor",
+   "run_by": [
+    [
+     "Josh Madakor",
+     ""
+    ]
+   ],
+   "subscribers": "231K",
+   "videos": "466",
+   "focus": "SOC skills, Microsoft Sentinel and careers",
+   "latest_upload": "2026-12"
+  },
+  {
+   "channel": "Matt Brown",
+   "url": "https://www.youtube.com/@mattbrwn",
+   "run_by": [
+    [
+     "Matt Brown",
+     "https://www.linkedin.com/in/mattbrwn"
+    ]
+   ],
+   "subscribers": "222K",
+   "videos": "169",
+   "focus": "IoT and hardware hacking",
+   "latest_upload": "2026-12"
+  },
+  {
    "channel": "Cyberwings Security",
    "url": "https://www.youtube.com/@cyberwingssecurity",
    "run_by": [
@@ -387,7 +378,7 @@
    ],
    "subscribers": "220K",
    "videos": "392",
-   "focus": "Ethical hacking, bug bounty and forensics",
+   "focus": "Ethical hacking and bug bounty, partly in Hindi",
    "latest_upload": "2026-12",
    "subscribers_jan_2025": "193K"
   },
@@ -407,49 +398,116 @@
    "subscribers_jan_2025": "161K"
   },
   {
-   "channel": "Guided Hacking",
-   "url": "https://www.youtube.com/@GuidedHacking",
+   "channel": "Prabh Nair",
+   "url": "https://www.youtube.com/@PrabhNair1",
    "run_by": [
     [
-     "Guided Hacking",
-     "https://guidedhacking.com"
+     "Prabh Nair",
+     "https://prabhnair.in"
     ]
    ],
-   "subscribers": "200K",
-   "videos": "589",
-   "focus": "Reverse engineering and game hacking",
-   "latest_upload": "2026-12",
-   "subscribers_jan_2025": "175K"
+   "subscribers": "195K",
+   "videos": "848",
+   "focus": "Certifications, GRC and SOC training",
+   "latest_upload": "2026-12"
   },
   {
-   "channel": "Ryan John",
-   "url": "https://www.youtube.com/@ryan_phdsec",
+   "channel": "Chris Greer",
+   "url": "https://www.youtube.com/@ChrisGreer",
    "run_by": [
     [
-     "Ryan John",
-     "https://x.com/phd_security"
+     "Chris Greer",
+     "https://packetschool.teachable.com"
     ]
    ],
-   "subscribers": "187K",
-   "videos": "168",
-   "focus": "Cybersecurity careers and software development",
-   "latest_upload": "2026-05",
-   "subscribers_jan_2025": "173K"
+   "subscribers": "179K",
+   "videos": "142",
+   "focus": "Wireshark and packet analysis",
+   "latest_upload": "2026-10"
   },
   {
-   "channel": "Technical Navigator",
-   "url": "https://www.youtube.com/@TechnicalNavigator",
+   "channel": "With Sandra",
+   "url": "https://www.youtube.com/@WithSandra",
    "run_by": [
     [
-     "Nitesh Singh",
-     "https://www.linkedin.com/in/technicalnavigator/"
+     "Sandra",
+     "https://learn.withcybersecurity.com"
     ]
    ],
-   "subscribers": "167K",
-   "videos": "414",
-   "focus": "Ethical hacking and Linux, in Hindi",
-   "latest_upload": "2026-05",
-   "subscribers_jan_2025": "169K"
+   "subscribers": "169K",
+   "videos": "558",
+   "focus": "Cybersecurity careers and certifications",
+   "latest_upload": "2026-12"
+  },
+  {
+   "channel": "Phillip Wylie",
+   "url": "https://www.youtube.com/@PhillipWylie",
+   "run_by": [
+    [
+     "Phillip Wylie",
+     "https://www.linkedin.com/in/phillipwylie"
+    ]
+   ],
+   "subscribers": "155K",
+   "videos": "857",
+   "focus": "Penetration testing and career interviews",
+   "latest_upload": "2026-12"
+  },
+  {
+   "channel": "Mehedi Shakeel",
+   "url": "https://www.youtube.com/@mehedishakeel",
+   "run_by": [
+    [
+     "Mehedi Shakeel",
+     "https://www.linkedin.com/in/mehedishakeel"
+    ]
+   ],
+   "subscribers": "155K",
+   "videos": "402",
+   "focus": "Ethical hacking, partly in Bangla",
+   "latest_upload": "2026-12"
+  },
+  {
+   "channel": "InfoSec Pat",
+   "url": "https://www.youtube.com/@InfoSecPat",
+   "run_by": [
+    [
+     "Pat Gorman",
+     ""
+    ]
+   ],
+   "subscribers": "151K",
+   "videos": "917",
+   "focus": "Penetration testing labs and careers",
+   "latest_upload": "2026-12"
+  },
+  {
+   "channel": "Contando Bits",
+   "url": "https://www.youtube.com/@ContandoBits",
+   "run_by": [
+    [
+     "Kike Gandia",
+     "https://www.instagram.com/contandobits_"
+    ]
+   ],
+   "subscribers": "148K",
+   "videos": "570",
+   "focus": "Hacking and networking, in Spanish",
+   "latest_upload": "2026-11"
+  },
+  {
+   "channel": "Marcus Hutchins",
+   "url": "https://www.youtube.com/@MalwareTechBlog",
+   "run_by": [
+    [
+     "Marcus Hutchins",
+     "https://marcushutchins.com"
+    ]
+   ],
+   "subscribers": "146K",
+   "videos": "102",
+   "focus": "Malware and reverse engineering",
+   "latest_upload": "2026-10"
   },
   {
    "channel": "STÖK",
@@ -465,6 +523,34 @@
    "focus": "Bug bounty and AI security interviews",
    "latest_upload": "2026-11",
    "subscribers_jan_2025": "135K"
+  },
+  {
+   "channel": "Cyber with Ben",
+   "url": "https://www.youtube.com/@CyberWithBen",
+   "run_by": [
+    [
+     "Ben",
+     "https://stan.store/CyberWithBen"
+    ]
+   ],
+   "subscribers": "132K",
+   "videos": "309",
+   "focus": "Beginner careers and certifications",
+   "latest_upload": "2026-12"
+  },
+  {
+   "channel": "Inside Cloud and Security",
+   "url": "https://www.youtube.com/@InsideCloudAndSecurity",
+   "run_by": [
+    [
+     "Pete Zerger",
+     "https://leanpub.com/podcasts/leanpub/pete-zerger-13-11-24"
+    ]
+   ],
+   "subscribers": "124K",
+   "videos": "147",
+   "focus": "CISSP, CCSP, CISM and CISA exam prep",
+   "latest_upload": "2026-12"
   },
   {
    "channel": "I.T Security Labs",
@@ -512,36 +598,6 @@
    "subscribers_jan_2025": "84K"
   },
   {
-   "channel": "Zanidd",
-   "url": "https://www.youtube.com/@zanidd",
-   "run_by": [
-    [
-     "Zanidd Tech",
-     "https://www.linkedin.com/in/zanidd-tech-a48122238/"
-    ]
-   ],
-   "subscribers": "94.8K",
-   "videos": "255",
-   "focus": "Hack The Box walkthroughs",
-   "latest_upload": "2025-06",
-   "subscribers_jan_2025": "97K"
-  },
-  {
-   "channel": "OPSWAT Academy",
-   "url": "https://www.youtube.com/@OPSWATAcademy",
-   "run_by": [
-    [
-     "OPSWAT",
-     "https://www.linkedin.com/company/76205245"
-    ]
-   ],
-   "subscribers": "89.4K",
-   "videos": "143",
-   "focus": "Critical infrastructure and OPSWAT product training",
-   "latest_upload": "2026-12",
-   "subscribers_jan_2025": "91.5K"
-  },
-  {
    "channel": "Jon Good",
    "url": "https://www.youtube.com/@JonGoodCyber",
    "run_by": [
@@ -555,36 +611,6 @@
    "focus": "Cybersecurity careers and certifications",
    "latest_upload": "2026-08",
    "subscribers_jan_2025": "68.6K"
-  },
-  {
-   "channel": "Spin The Hack",
-   "url": "https://www.youtube.com/@SpinTheHack",
-   "run_by": [
-    [
-     "Spin The Hack",
-     "https://www.linkedin.com/company/spin-the-hack/"
-    ]
-   ],
-   "subscribers": "79.5K",
-   "videos": "402",
-   "focus": "Penetration testing for beginners, in Hindi",
-   "latest_upload": "2023-01",
-   "subscribers_jan_2025": "77.5K"
-  },
-  {
-   "channel": "Black Hills Information Security",
-   "url": "https://www.youtube.com/@BlackHillsInformationSecurity",
-   "run_by": [
-    [
-     "John Strand",
-     "https://www.linkedin.com/in/john-strand-a1b4b62/"
-    ]
-   ],
-   "subscribers": "77.3K",
-   "videos": "1K",
-   "focus": "Webcasts, security news and pentesting",
-   "latest_upload": "2026-12",
-   "subscribers_jan_2025": "61.5K"
   },
   {
    "channel": "TechsavvyProductions",
@@ -606,7 +632,7 @@
    "url": "https://www.youtube.com/@13Cubed",
    "run_by": [
     [
-     "13Cubed",
+     "Richard Davis",
      "https://www.linkedin.com/company/13cubed/"
     ]
    ],
@@ -647,21 +673,6 @@
    "subscribers_jan_2025": "52.8K"
   },
   {
-   "channel": "SecurityFWD",
-   "url": "https://www.youtube.com/@SecurityFWD",
-   "run_by": [
-    [
-     "Varonis (sponsor)",
-     "https://www.varonis.com"
-    ]
-   ],
-   "subscribers": "61.2K",
-   "videos": "685",
-   "focus": "Security tools and hardware projects",
-   "latest_upload": "2024-12",
-   "subscribers_jan_2025": "60K"
-  },
-  {
    "channel": "The Cyber Expert",
    "url": "https://www.youtube.com/@TheCyberExpert",
    "run_by": [
@@ -690,36 +701,6 @@
    "focus": "Bug bounty and career tips",
    "latest_upload": "2026-12",
    "subscribers_jan_2025": "56.9K"
-  },
-  {
-   "channel": "SikhoLive Cyber Security",
-   "url": "https://www.youtube.com/@sikholive",
-   "run_by": [
-    [
-     "Shesh Chauhan",
-     "https://www.linkedin.com/in/sikholive/"
-    ]
-   ],
-   "subscribers": "58.7K",
-   "videos": "217",
-   "focus": "Ethical hacking labs, partly in Hindi",
-   "latest_upload": "2026-12",
-   "subscribers_jan_2025": "56.7K"
-  },
-  {
-   "channel": "Wild West Hackin' Fest",
-   "url": "https://www.youtube.com/@WildWestHackinFest",
-   "run_by": [
-    [
-     "John Strand",
-     "https://www.linkedin.com/in/john-strand-a1b4b62/"
-    ]
-   ],
-   "subscribers": "56.8K",
-   "videos": "579",
-   "focus": "Conference talks and training",
-   "latest_upload": "2026-12",
-   "subscribers_jan_2025": "53.4K"
   },
   {
    "channel": "The XSS Rat",

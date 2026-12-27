@@ -4,7 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/anshug/top-50-security-youtube-channels)](https://github.com/anshug/top-50-security-youtube-channels/stargazers)
 
-**50 popular cybersecurity YouTube channels ranked by subscribers, with video counts, focus, latest upload and who runs each one.**
+**50 cybersecurity YouTube channels, each led by a person and focused on teaching, ranked by subscribers, with video counts, focus, latest upload and who runs each one.**
 
 **[Web page](https://anshug.github.io/top-50-security-youtube-channels/)** | [Channels](#channels) | [FAQ](#faq) | [Suggest a channel](#suggest-or-correct-a-channel)
 
@@ -24,25 +24,25 @@ Counts checked {{UPDATED}}. They are the rounded figures YouTube shows, and they
 
 On this list, NetworkChuck leads with 5.51 million subscribers, followed by David Bombal with 3.14 million and Computerphile with 2.65 million.
 
-**Which channels grew the fastest?**
-
-Since January 2025, Professor Messer grew the most in percentage terms, up about 37%, from 1.03 million to 1.41 million. NahamSec, 13Cubed and Techlore each grew by about a third.
-
-**Which channels have gone quiet?**
-
-Seven had not posted in the 12 months before the check: HackerSploit, Null Byte, PwnFunction, Zanidd, SecurityFWD, Cyberspatial and Spin The Hack. Their older videos are still available.
-
-**Which channels teach in Hindi?**
-
-TechChip, Technical Navigator and Spin The Hack post in Hindi, and SikhoLive Cyber Security has some videos in Hindi.
-
 **How are the channels chosen and ranked?**
 
-The list is curated, so it does not include every large security channel. Channels are ranked by the subscriber count shown on YouTube, and ties go to the channel with more videos.
+Each channel has to focus on teaching and be led by a person. Channels run by cybersecurity companies, and channels that mainly promote products, are left out. The list is ranked by the subscriber count shown on YouTube, and ties go to the channel with more videos. It is curated, so some good channels are missing.
+
+**Are all of the channels still active?**
+
+All but one posted a video in the 12 months before the check. The exception is HackerSploit, last updated in April 2025, which stays because its large library of tutorials is still available.
+
+**Which channels teach in languages other than English?**
+
+TechChip teaches in Hindi, and Bitten Tech and Cyberwings Security teach partly in Hindi. El Pingüino de Mario and Contando Bits teach in Spanish, and Mehedi Shakeel has some videos in Bangla.
+
+**Do these channels sell anything?**
+
+Many of the creators also sell courses or take sponsors, so expect some promotion. The YouTube videos themselves are free to watch.
 
 ## Suggest or Correct a Channel
 
-[Open an issue](https://github.com/anshug/top-50-security-youtube-channels/issues) with the channel link and what should change. For a pull request, edit `data.json` and run `python3 build.py`, which rebuilds the README and web page.
+[Open an issue](https://github.com/anshug/top-50-security-youtube-channels/issues) with the channel link and what should change. New channels should be led by a person, focus on teaching and be active. For a pull request, edit `data.json` and run `python3 build.py`, which rebuilds the README and web page.
 
 ## License
 
