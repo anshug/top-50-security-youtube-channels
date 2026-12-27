@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use or adapt this list, please cite it as below."
+title: "Top 50 Security YouTube Channels"
+type: dataset
+authors:
+  - given-names: Anshu
+    family-names: Gupta
+    affiliation: Fixin Security
+    website: "https://www.linkedin.com/in/fromanshu/"
+url: "https://anshug.github.io/top-50-security-youtube-channels/"
+repository-code: "https://github.com/anshug/top-50-security-youtube-channels"
+license: CC-BY-4.0
+keywords:
+  - cybersecurity
+  - youtube channels
+  - ethical hacking
+  - security training

@@ -1,0 +1,755 @@
+{
+ "checked": "2026-12-27",
+ "channels": [
+  {
+   "channel": "NetworkChuck",
+   "url": "https://www.youtube.com/@NetworkChuck",
+   "run_by": [
+    [
+     "Chuck Keith",
+     "https://networkchuck.com"
+    ]
+   ],
+   "subscribers": "5.51M",
+   "videos": "659",
+   "focus": "Networking, Linux and IT certifications",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": null
+  },
+  {
+   "channel": "David Bombal",
+   "url": "https://www.youtube.com/@davidbombal",
+   "run_by": [
+    [
+     "David Bombal",
+     "https://www.linkedin.com/in/davidbombal/"
+    ]
+   ],
+   "subscribers": "3.14M",
+   "videos": "2.2K",
+   "focus": "Networking, ethical hacking, Linux and Python",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "2.69M"
+  },
+  {
+   "channel": "Computerphile",
+   "url": "https://www.youtube.com/@Computerphile",
+   "run_by": [
+    [
+     "Brady Haran",
+     "https://en.wikipedia.org/wiki/Brady_Haran"
+    ]
+   ],
+   "subscribers": "2.65M",
+   "videos": "952",
+   "focus": "Computer science, including security and cryptography",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "2.5M"
+  },
+  {
+   "channel": "John Hammond",
+   "url": "https://www.youtube.com/@_JohnHammond",
+   "run_by": [
+    [
+     "John Hammond",
+     "https://www.linkedin.com/in/johnhammond010/"
+    ]
+   ],
+   "subscribers": "2.18M",
+   "videos": "1.9K",
+   "focus": "Malware analysis, CTFs and ethical hacking",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "1.9M"
+  },
+  {
+   "channel": "Professor Messer",
+   "url": "https://www.youtube.com/@professormesser",
+   "run_by": [
+    [
+     "Professor Messer",
+     "https://www.linkedin.com/company/professormesser/"
+    ]
+   ],
+   "subscribers": "1.41M",
+   "videos": "3.3K",
+   "focus": "CompTIA A+, Network+ and Security+ training",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "1.03M"
+  },
+  {
+   "channel": "Loi Liang Yang",
+   "url": "https://www.youtube.com/@LoiLiangYang",
+   "run_by": [
+    [
+     "Loi Liang Yang",
+     "https://www.linkedin.com/in/loiliangyang"
+    ]
+   ],
+   "subscribers": "1.23M",
+   "videos": "498",
+   "focus": "Ethical hacking and penetration testing",
+   "latest_upload": "2026-04",
+   "subscribers_jan_2025": "1.15M"
+  },
+  {
+   "channel": "The Cyber Mentors",
+   "url": "https://www.youtube.com/@TCMSecurityAcademy",
+   "run_by": [
+    [
+     "TCM Security",
+     "https://www.linkedin.com/company/tcm-security-inc"
+    ]
+   ],
+   "subscribers": "1.03M",
+   "videos": "638",
+   "focus": "Ethical hacking and security training",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "854K"
+  },
+  {
+   "channel": "HackerSploit",
+   "url": "https://www.youtube.com/@HackerSploit",
+   "run_by": [
+    [
+     "Alexis Ahmed",
+     "https://www.linkedin.com/in/alexisahmed/"
+    ]
+   ],
+   "subscribers": "1.03M",
+   "videos": "486",
+   "focus": "Penetration testing and red team training",
+   "latest_upload": "2025-04",
+   "subscribers_jan_2025": "950K"
+  },
+  {
+   "channel": "Hak5",
+   "url": "https://www.youtube.com/@hak5",
+   "run_by": [
+    [
+     "Hak5",
+     "https://www.linkedin.com/company/hak5-llc/"
+    ]
+   ],
+   "subscribers": "1M",
+   "videos": "2.1K",
+   "focus": "Security news and pentest gear",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "948K"
+  },
+  {
+   "channel": "Null Byte",
+   "url": "https://www.youtube.com/@NullByteWHT",
+   "run_by": [
+    [
+     "WonderHowTo",
+     "https://null-byte.wonderhowto.com/"
+    ]
+   ],
+   "subscribers": "953K",
+   "videos": "234",
+   "focus": "Ethical hacking tutorials",
+   "latest_upload": "2025-05",
+   "subscribers_jan_2025": "946K"
+  },
+  {
+   "channel": "LiveOverflow",
+   "url": "https://www.youtube.com/@LiveOverflow",
+   "run_by": [
+    [
+     "Fabian F.",
+     "https://www.linkedin.com/in/liveoverflow/"
+    ]
+   ],
+   "subscribers": "951K",
+   "videos": "468",
+   "focus": "Hacking, CTFs and exploit research",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "898K"
+  },
+  {
+   "channel": "Unsupervised Learning",
+   "url": "https://www.youtube.com/@unsupervised-learning",
+   "run_by": [
+    [
+     "Daniel Miessler",
+     "https://www.linkedin.com/in/danielmiessler/"
+    ]
+   ],
+   "subscribers": "699K",
+   "videos": "300",
+   "focus": "AI, security and interviews",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "642K"
+  },
+  {
+   "channel": "zSecurity",
+   "url": "https://www.youtube.com/@zSecurity",
+   "run_by": [
+    [
+     "zSecurity",
+     "https://www.linkedin.com/company/zsecurity-com/"
+    ]
+   ],
+   "subscribers": "667K",
+   "videos": "371",
+   "focus": "Ethical hacking training",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "538K"
+  },
+  {
+   "channel": "PC Security Channel",
+   "url": "https://www.youtube.com/@pcsecuritychannel",
+   "run_by": [
+    [
+     "PC Security Channel",
+     "https://www.linkedin.com/company/tpsctech/"
+    ]
+   ],
+   "subscribers": "648K",
+   "videos": "763",
+   "focus": "Antivirus testing and malware analysis",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "549K"
+  },
+  {
+   "channel": "Hussein Nasser",
+   "url": "https://www.youtube.com/@hnasr",
+   "run_by": [
+    [
+     "Hussein Nasser",
+     "https://www.linkedin.com/in/hnaser/"
+    ]
+   ],
+   "subscribers": "529K",
+   "videos": "1K",
+   "focus": "Backend and software engineering",
+   "latest_upload": "2026-10",
+   "subscribers_jan_2025": "453K"
+  },
+  {
+   "channel": "Seytonic",
+   "url": "https://www.youtube.com/@Seytonic",
+   "run_by": [
+    [
+     "Jhonti Todd-Simpson",
+     "https://www.linkedin.com/in/jhonti-todd-simpson-80b849174/"
+    ]
+   ],
+   "subscribers": "497K",
+   "videos": "354",
+   "focus": "Security news explained",
+   "latest_upload": "2026-10",
+   "subscribers_jan_2025": "459K"
+  },
+  {
+   "channel": "TechChip",
+   "url": "https://www.youtube.com/@techchipnet",
+   "run_by": [
+    [
+     "TechChip",
+     ""
+    ]
+   ],
+   "subscribers": "452K",
+   "videos": "658",
+   "focus": "Ethical hacking and Linux, in Hindi",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "420K"
+  },
+  {
+   "channel": "Bitten Tech",
+   "url": "https://www.youtube.com/@BittenTech",
+   "run_by": [
+    [
+     "Ansh Bhawnani",
+     "https://www.linkedin.com/in/ansh-bhawnani/"
+    ]
+   ],
+   "subscribers": "428K",
+   "videos": "1.1K",
+   "focus": "Ethical hacking and application security",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "361K"
+  },
+  {
+   "channel": "IppSec",
+   "url": "https://www.youtube.com/@ippsec",
+   "run_by": [
+    [
+     "IppSec",
+     "https://ippsec.rocks"
+    ]
+   ],
+   "subscribers": "323K",
+   "videos": "563",
+   "focus": "Hack The Box walkthroughs",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "254K"
+  },
+  {
+   "channel": "Techlore",
+   "url": "https://www.youtube.com/@techlore",
+   "run_by": [
+    [
+     "Henry Fisher",
+     "https://www.linkedin.com/company/techloreinc/"
+    ]
+   ],
+   "subscribers": "318K",
+   "videos": "739",
+   "focus": "Privacy, security and digital rights",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "240K"
+  },
+  {
+   "channel": "IT Career Questions",
+   "url": "https://www.youtube.com/@ITCareerQuestions",
+   "run_by": [
+    [
+     "Zach Hill",
+     "https://www.linkedin.com/in/iamnerdy/"
+    ]
+   ],
+   "subscribers": "295K",
+   "videos": "1.2K",
+   "focus": "IT career advice",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "285K"
+  },
+  {
+   "channel": "Simply Cyber",
+   "url": "https://www.youtube.com/@SimplyCyber",
+   "run_by": [
+    [
+     "Gerald Auger",
+     "https://www.linkedin.com/in/geraldauger/"
+    ]
+   ],
+   "subscribers": "280K",
+   "videos": "2.4K",
+   "focus": "Daily threat briefings and career advice",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "216K"
+  },
+  {
+   "channel": "Cyberspatial",
+   "url": "https://www.youtube.com/@Cyberspatial",
+   "run_by": [
+    [
+     "Cyberspatial",
+     "https://www.linkedin.com/company/cyberspatial/"
+    ]
+   ],
+   "subscribers": "280K",
+   "videos": "43",
+   "focus": "Network analysis and security training",
+   "latest_upload": "2024-08",
+   "subscribers_jan_2025": "280K"
+  },
+  {
+   "channel": "PwnFunction",
+   "url": "https://www.youtube.com/@PwnFunction",
+   "run_by": [
+    [
+     "Suraj M",
+     "https://www.linkedin.com/in/pwnfunction/"
+    ]
+   ],
+   "subscribers": "238K",
+   "videos": "22",
+   "focus": "Animated vulnerability explainers",
+   "latest_upload": "2025-06",
+   "subscribers_jan_2025": "206K"
+  },
+  {
+   "channel": "Grant Collins",
+   "url": "https://www.youtube.com/@collinsinfosec",
+   "run_by": [
+    [
+     "Grant Collins",
+     ""
+    ]
+   ],
+   "subscribers": "236K",
+   "videos": "326",
+   "focus": "Cybersecurity careers and projects",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "222K"
+  },
+  {
+   "channel": "Cyberwings Security",
+   "url": "https://www.youtube.com/@cyberwingssecurity",
+   "run_by": [
+    [
+     "Rahul Kumar",
+     "https://www.linkedin.com/in/rahul-kumar-b35794165"
+    ]
+   ],
+   "subscribers": "220K",
+   "videos": "392",
+   "focus": "Ethical hacking, bug bounty and forensics",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "193K"
+  },
+  {
+   "channel": "NahamSec",
+   "url": "https://www.youtube.com/@NahamSec",
+   "run_by": [
+    [
+     "Ben Sadeghipour",
+     "https://www.linkedin.com/in/nahamsec/"
+    ]
+   ],
+   "subscribers": "214K",
+   "videos": "531",
+   "focus": "Bug bounty and web hacking",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "161K"
+  },
+  {
+   "channel": "Guided Hacking",
+   "url": "https://www.youtube.com/@GuidedHacking",
+   "run_by": [
+    [
+     "Guided Hacking",
+     "https://guidedhacking.com"
+    ]
+   ],
+   "subscribers": "200K",
+   "videos": "589",
+   "focus": "Reverse engineering and game hacking",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "175K"
+  },
+  {
+   "channel": "Ryan John",
+   "url": "https://www.youtube.com/@ryan_phdsec",
+   "run_by": [
+    [
+     "Ryan John",
+     "https://x.com/phd_security"
+    ]
+   ],
+   "subscribers": "187K",
+   "videos": "168",
+   "focus": "Cybersecurity careers and software development",
+   "latest_upload": "2026-05",
+   "subscribers_jan_2025": "173K"
+  },
+  {
+   "channel": "Technical Navigator",
+   "url": "https://www.youtube.com/@TechnicalNavigator",
+   "run_by": [
+    [
+     "Nitesh Singh",
+     "https://www.linkedin.com/in/technicalnavigator/"
+    ]
+   ],
+   "subscribers": "167K",
+   "videos": "414",
+   "focus": "Ethical hacking and Linux, in Hindi",
+   "latest_upload": "2026-05",
+   "subscribers_jan_2025": "169K"
+  },
+  {
+   "channel": "STÖK",
+   "url": "https://www.youtube.com/@STOKfredrik",
+   "run_by": [
+    [
+     "Fredrik STÖK Alexandersson",
+     "https://www.linkedin.com/in/fredrikalexandersson/"
+    ]
+   ],
+   "subscribers": "142K",
+   "videos": "102",
+   "focus": "Bug bounty and AI security interviews",
+   "latest_upload": "2026-11",
+   "subscribers_jan_2025": "135K"
+  },
+  {
+   "channel": "I.T Security Labs",
+   "url": "https://www.youtube.com/@ITSecurityLabs",
+   "run_by": [
+    [
+     "I.T Security Labs",
+     ""
+    ]
+   ],
+   "subscribers": "113K",
+   "videos": "503",
+   "focus": "Active Directory and detection labs",
+   "latest_upload": "2026-11",
+   "subscribers_jan_2025": "115K"
+  },
+  {
+   "channel": "Rana Khalil",
+   "url": "https://www.youtube.com/@ranakhalilhacks",
+   "run_by": [
+    [
+     "Rana Khalil",
+     "https://www.linkedin.com/in/ranakhalil1/"
+    ]
+   ],
+   "subscribers": "106K",
+   "videos": "190",
+   "focus": "Web application security",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "88.7K"
+  },
+  {
+   "channel": "InsiderPhD",
+   "url": "https://www.youtube.com/@InsiderPhD",
+   "run_by": [
+    [
+     "Katie Paxton-Fear",
+     "https://www.linkedin.com/in/katiepf/"
+    ]
+   ],
+   "subscribers": "103K",
+   "videos": "114",
+   "focus": "Bug bounty and API security",
+   "latest_upload": "2026-07",
+   "subscribers_jan_2025": "84K"
+  },
+  {
+   "channel": "Zanidd",
+   "url": "https://www.youtube.com/@zanidd",
+   "run_by": [
+    [
+     "Zanidd Tech",
+     "https://www.linkedin.com/in/zanidd-tech-a48122238/"
+    ]
+   ],
+   "subscribers": "94.8K",
+   "videos": "255",
+   "focus": "Hack The Box walkthroughs",
+   "latest_upload": "2025-06",
+   "subscribers_jan_2025": "97K"
+  },
+  {
+   "channel": "OPSWAT Academy",
+   "url": "https://www.youtube.com/@OPSWATAcademy",
+   "run_by": [
+    [
+     "OPSWAT",
+     "https://www.linkedin.com/company/76205245"
+    ]
+   ],
+   "subscribers": "89.4K",
+   "videos": "143",
+   "focus": "Critical infrastructure and OPSWAT product training",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "91.5K"
+  },
+  {
+   "channel": "Jon Good",
+   "url": "https://www.youtube.com/@JonGoodCyber",
+   "run_by": [
+    [
+     "Jon Good",
+     "https://www.linkedin.com/in/jongoodcyber/"
+    ]
+   ],
+   "subscribers": "79.8K",
+   "videos": "704",
+   "focus": "Cybersecurity careers and certifications",
+   "latest_upload": "2026-08",
+   "subscribers_jan_2025": "68.6K"
+  },
+  {
+   "channel": "Spin The Hack",
+   "url": "https://www.youtube.com/@SpinTheHack",
+   "run_by": [
+    [
+     "Spin The Hack",
+     "https://www.linkedin.com/company/spin-the-hack/"
+    ]
+   ],
+   "subscribers": "79.5K",
+   "videos": "402",
+   "focus": "Penetration testing for beginners, in Hindi",
+   "latest_upload": "2023-01",
+   "subscribers_jan_2025": "77.5K"
+  },
+  {
+   "channel": "Black Hills Information Security",
+   "url": "https://www.youtube.com/@BlackHillsInformationSecurity",
+   "run_by": [
+    [
+     "John Strand",
+     "https://www.linkedin.com/in/john-strand-a1b4b62/"
+    ]
+   ],
+   "subscribers": "77.3K",
+   "videos": "1K",
+   "focus": "Webcasts, security news and pentesting",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "61.5K"
+  },
+  {
+   "channel": "TechsavvyProductions",
+   "url": "https://www.youtube.com/@TechsavvyProductions",
+   "run_by": [
+    [
+     "Lowell Vanderpool",
+     "https://www.linkedin.com/in/lowell-vanderpool-57970623"
+    ]
+   ],
+   "subscribers": "76.1K",
+   "videos": "326",
+   "focus": "IT, networking and Windows support",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "71.3K"
+  },
+  {
+   "channel": "13Cubed",
+   "url": "https://www.youtube.com/@13Cubed",
+   "run_by": [
+    [
+     "13Cubed",
+     "https://www.linkedin.com/company/13cubed/"
+    ]
+   ],
+   "subscribers": "71.6K",
+   "videos": "136",
+   "focus": "Digital forensics",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "53.8K"
+  },
+  {
+   "channel": "Bug Bounty Reports Explained",
+   "url": "https://www.youtube.com/@BugBountyReportsExplained",
+   "run_by": [
+    [
+     "Grzegorz Niedziela",
+     "https://www.linkedin.com/in/gniedziela"
+    ]
+   ],
+   "subscribers": "68.4K",
+   "videos": "291",
+   "focus": "Bug bounty report breakdowns",
+   "latest_upload": "2026-06",
+   "subscribers_jan_2025": "60.3K"
+  },
+  {
+   "channel": "Motasem Hamdan",
+   "url": "https://www.youtube.com/@MotasemHamdan",
+   "run_by": [
+    [
+     "Motasem Hamdan",
+     "https://www.linkedin.com/in/motasem-hamdan-7673289b"
+    ]
+   ],
+   "subscribers": "65.9K",
+   "videos": "1.2K",
+   "focus": "Certification prep and lab walkthroughs",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "52.8K"
+  },
+  {
+   "channel": "SecurityFWD",
+   "url": "https://www.youtube.com/@SecurityFWD",
+   "run_by": [
+    [
+     "Varonis (sponsor)",
+     "https://www.varonis.com"
+    ]
+   ],
+   "subscribers": "61.2K",
+   "videos": "685",
+   "focus": "Security tools and hardware projects",
+   "latest_upload": "2024-12",
+   "subscribers_jan_2025": "60K"
+  },
+  {
+   "channel": "The Cyber Expert",
+   "url": "https://www.youtube.com/@TheCyberExpert",
+   "run_by": [
+    [
+     "Harshit Joshi",
+     "https://www.linkedin.com/in/harshit-joshi-1b29a5199/"
+    ]
+   ],
+   "subscribers": "60.5K",
+   "videos": "586",
+   "focus": "CTFs, exploitation and AI red teaming",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "48.4K"
+  },
+  {
+   "channel": "Farah Hawa",
+   "url": "https://www.youtube.com/@FarahHawa",
+   "run_by": [
+    [
+     "Farah Hawa",
+     "https://www.linkedin.com/in/farah-hawa-a012b8162"
+    ]
+   ],
+   "subscribers": "59K",
+   "videos": "108",
+   "focus": "Bug bounty and career tips",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "56.9K"
+  },
+  {
+   "channel": "SikhoLive Cyber Security",
+   "url": "https://www.youtube.com/@sikholive",
+   "run_by": [
+    [
+     "Shesh Chauhan",
+     "https://www.linkedin.com/in/sikholive/"
+    ]
+   ],
+   "subscribers": "58.7K",
+   "videos": "217",
+   "focus": "Ethical hacking labs, partly in Hindi",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "56.7K"
+  },
+  {
+   "channel": "Wild West Hackin' Fest",
+   "url": "https://www.youtube.com/@WildWestHackinFest",
+   "run_by": [
+    [
+     "John Strand",
+     "https://www.linkedin.com/in/john-strand-a1b4b62/"
+    ]
+   ],
+   "subscribers": "56.8K",
+   "videos": "579",
+   "focus": "Conference talks and training",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "53.4K"
+  },
+  {
+   "channel": "The XSS Rat",
+   "url": "https://www.youtube.com/@TheXSSRat",
+   "run_by": [
+    [
+     "Wesley Thijs",
+     "https://www.linkedin.com/in/wesley-thijs-8b384828a/"
+    ]
+   ],
+   "subscribers": "52.1K",
+   "videos": "1.2K",
+   "focus": "Bug bounty and web hacking labs",
+   "latest_upload": "2026-12",
+   "subscribers_jan_2025": "46.5K"
+  },
+  {
+   "channel": "GynvaelEN",
+   "url": "https://www.youtube.com/@GynvaelEN",
+   "run_by": [
+    [
+     "Gynvael Coldwind",
+     "https://gynvael.coldwind.pl/"
+    ]
+   ],
+   "subscribers": "43.5K",
+   "videos": "173",
+   "focus": "CTFs, security and programming",
+   "latest_upload": "2026-08",
+   "subscribers_jan_2025": "43.1K"
+  }
+ ]
+}
